@@ -1,8 +1,8 @@
 /*
  Database Setup
 */
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_PUBLISHABLE_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
+const SUPABASE_URL = "https://sgfjxpddegfkbbefcofh.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_S1vpCUlIUbOJpgXH0AJi2w_ejTuU9pi";
 
 let supabaseClient = null;
 const supabaseConfigured =
