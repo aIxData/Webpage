@@ -12,23 +12,26 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
-  <!-- GTAG  -->
-  <script>
-    window.PORTFOLIO_GA_ID = "G-6B297QPCE3";
-    (function () {
-      const id = window.PORTFOLIO_GA_ID;
-      if (!/^G-[A-Z0-9]{6,}$/.test(id)) return;
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function () { window.dataLayer.push(arguments); };
-      window.gtag("js", new Date());
-      window.gtag("config", id);
-      const script = document.createElement("script");
-      script.async = true;
-      script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
-      document.head.appendChild(script);
-    })();
-  </script>
-</head>
+  
+<!-- G Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6B297QPCE3"></script>
+
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        window.dataLayer.push(arguments);
+    }
+
+    window.gtag = gtag;
+
+    gtag("js", new Date());
+
+    gtag("config", "G-6B297QPCE3", {
+        send_page_view: true
+    });
+</script>
+
 
 <!-- FLOATING MUSIC WIDGET -->
 <audio id="backgroundMusic" src="webpage-song.mp3" autoplay="metadata" loop></audio>
