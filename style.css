@@ -603,3 +603,38 @@ p { color: var(--muted); }
     }
 
 }
+
+/* =========================================
+   RESPONSIVE PROFILE IMAGE
+========================================= */
+
+.profile-image {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: 420px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 20px;
+    margin-inline: auto;
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 768px) {
+    .profile-image {
+        width: 75%;
+        max-width: 260px;
+        height: 290px;
+        margin: 25px auto;
+        object-fit: cover;
+        object-position: center top;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .profile-image {
+        width: 68%;
+        max-width: 220px;
+        height: 250px;
+    }
+}
