@@ -1,21 +1,27 @@
-/*
- Database Setup
-*/
+/* =========================================
+   DATABASE CONFIGURATION
+========================================= */
+
 const SUPABASE_URL = "https://sgfjxpddegfkbbefcofh.supabase.co";
+
 const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_S1vpCUlIUbOJpgXH0AJi2w_ejTuU9pi";
 
 let supabaseClient = null;
-const supabaseConfigured =
-  SUPABASE_URL.startsWith("https://") &&
-  !SUPABASE_URL.includes("https://sgfjxpddegfkbbefcofh.supabase.co") &&
-  SUPABASE_PUBLISHABLE_KEY &&
-  !SUPABASE_PUBLISHABLE_KEY.includes("sb_publishable_S1vpCUlIUbOJpgXH0AJi2w_ejTuU9pi");
 
-if (supabaseConfigured && window.supabase?.createClient) {
-  supabaseClient = window.supabase.createClient(
-    SUPABASE_URL,
-    SUPABASE_PUBLISHABLE_KEY
-  );
+if (
+    SUPABASE_URL.startsWith("https://") &&
+    SUPABASE_PUBLISHABLE_KEY &&
+    window.supabase &&
+    typeof window.supabase.createClient === "function"
+) {
+    supabaseClient = window.supabase.createClient(
+        SUPABASE_URL,
+        SUPABASE_PUBLISHABLE_KEY
+    );
+
+    console.log("Respond has been sent,Thank you.");
+} else {
+    console.error("Opsie, We failed to catch your response");
 }
 
 // Mobile navigation
